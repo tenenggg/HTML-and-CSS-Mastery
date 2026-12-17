@@ -1,0 +1,84 @@
+<!-- 
+================================================================================
+HTML STRUCTURAL ELEMENTS: <main> vs <section> vs <div>
+================================================================================
+
+1. <main> (The Unique Core)
+   - Wraps the dominant, central content unique to this specific page.
+   - RULE: Only ONE visible <main> element is allowed per page.
+   - Keep global navigation, site headers, and footers OUTSIDE of <main>.
+
+   Example:
+   <main>
+       <h1>Main Page Title</h1>
+       <p>Unique core content goes here...</p>
+   </main>
+
+
+2. <section> (The Thematic Group)
+   - has semantic meaning
+   - Groups related content together under a shared topic or theme.
+   - BEST PRACTICE: Every <section> should ideally have its own heading (<h2>-<h6>).
+   - Use it to divide your <main> content into logical, scannable sub-chapters.
+
+   Example:
+   <section>
+       <h2>Section Sub-heading</h2>
+       <p>Thematic content goes here...</p>
+   </section>
+
+
+3. <div> (The Generic Box)
+   - Has NO semantic meaning (invisible to SEO/screen readers).
+   - Use strictly for layout styling (CSS Flexbox/Grid), alignment, or JS targeting.
+   - BEST PRACTICE: Use only when no other semantic tag fits.
+
+   Example:
+   <div class="card-styling-only">
+       <p>Content styled inside a generic container...</p>
+   </div>
+
+================================================================================
+-->
+
+
+<!-- 
+================================================================================
+HTML COMPANION: WHAT IS SEMANTIC HTML?
+================================================================================
+
+1. WHAT IS SEMANTIC MEANING?
+   - "Semantic" means "relating to meaning."
+   - Semantic HTML refers to using tags that clearly describe their content to
+     browsers, search engines, and screen readers (e.g., <header>, <article>, <button>).
+   - Non-semantic elements (like <div> and <span>) act only as empty containers 
+     and carry no structural meaning.
+
+2. WHY IT IS CRITICAL (THE THREE PILLARS):
+   - ACCESSIBILITY (a11y): Screen readers use these tags as landmarks to help
+     visually impaired users navigate pages quickly (e.g., skipping straight to <nav>).
+   - SEO (Search Engine Optimization): Search engine crawlers (like Google) read
+     semantic tags to understand which content is the most important to index.
+   - DEVELOPER EXPERIENCE: Eliminates "div soup." Clean, semantic code is 
+     vastly easier for you and your team to read, debug, and maintain.
+
+3. GOLDEN RULE OF WEB DEVELOPMENT:
+   - Use HTML tags to define WHAT the content is (its structural meaning).
+   - Use CSS to define HOW the content looks (its visual presentation).
+
+================================================================================
+-->
+
+
+
+<div>
+  <p>Example paragraph element.</p>
+</div>
+
+<!-- the div element are used to group other elements
+    mainly use it when you want to group HTML elements that will share a set of CSS styles
+    
+    there are times when another element would be more appropriate.
+    For example, if you wanted to divide up your content into sections, 
+    then the section element would be more appropriate than a div element
+-->

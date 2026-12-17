@@ -1,0 +1,109 @@
+* {                                                                             /* Apply to all elements */
+  box-sizing: border-box; /* Prevent layout issues */
+  font-family: Arial, sans-serif; /* Default font */
+}
+
+#title {
+  color: red;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+}
+
+.red-box {
+  background-color: red;
+}
+
+.blue-box {
+  background-color: blue;
+}
+
+body {                                                                        /* Body styles */                                             
+  margin: 0; /* Remove browser default spacing */
+}
+
+.page {                                                                         /* Page wrapper */
+  display: flex; /* Enable flexbox */
+  justify-content: center; /* Horizontal center */
+  align-items: center; /* Vertical center */
+  min-height: 100vh; /* Full screen height */
+  background-color: #f0f2f5; /* Page background */
+}
+
+.card {                                                                        /* Card styles */                
+  background: white; /* Card background */
+  padding: 24px; /* Space inside card */
+  border-radius: 12px; /* Rounded corners */
+  width: 320px; /* Card width */
+  display: flex; /* Flexbox */
+  flex-direction: column; /* Stack items vertically */
+  gap: 12px; /* Space between items */
+}
+
+h1 {                                                                      /* Heading styles */              
+  margin: 0; /* Remove default spacing */
+}
+
+p {                                                                        /* Paragraph styles */                           
+  font-size: 14px; /* Text size */
+}
+
+.highlight {                                                             /* Highlighted text */                 
+  color: blue; /* Text color */
+  font-weight: bold; /* Thicker text */
+}
+
+form {                                                                      /* Form styles */                       
+  display: flex; /* Flexbox */
+  flex-direction: column; /* Vertical inputs */
+  gap: 10px; /* Space between inputs */
+}
+
+input {                                                                     /* Input styles */      
+  padding: 8px; /* Space inside input */
+  border-radius: 6px; /* Rounded edges */
+  border: 1px solid #ccc; /* Light border */
+}
+
+button {                                                                /* Button styles */             
+  padding: 10px; /* Button size */
+  border: none; /* Remove border */
+  border-radius: 6px; /* Rounded */
+  background-color: #007bff; /* Blue */
+  color: white; /* Text color */
+  cursor: pointer; /* Hand cursor */
+}
+
+button:hover {                                                          /* Button hover effect */           
+  background-color: #0056b3; /* Darker on hover */
+}
+
+a {                                                                       /* Link styles */             
+  text-align: center; /* Center link */
+  text-decoration: none; /* Remove underline */
+  color: #007bff; /* Link color */
+}
+
+/* Responsive: phone screens */                                             /*If screen is small (phone) → change layout*/
+@media (max-width: 768px) {                                                 /* Media query for small screens */
+  .card {
+    width: 90%; /* Smaller screens use more width */
+  }
+}
+
+
+/* 
+
+ID (#) → only once
+
+| Property          | Meaning              |
+| ----------------- | -------------------- |
+| `display: flex`   | Turn on flex         |
+| `justify-content` | Horizontal alignment |
+| `align-items`     | Vertical alignment   |
+| `gap`             | Space between items  |
+| `flex-direction`  | Row or column layout  |
+
+*/

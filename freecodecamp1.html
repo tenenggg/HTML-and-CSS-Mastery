@@ -1,0 +1,96 @@
+<img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Two tabby kittens sleeping together on a couch." />      <!--    example of void elements : image element -->
+
+<!--void elements doesnt have a closing tag, doesnt have a content and only have a start tag 
+    sometimes u will see void elements that use / before > because their compiler make it so 
+    in real world development u will see both forms  
+
+    src attributes is used to specify the location of that IMAGE 
+    while alt attributes is to provide short descriptive text for that images 
+    try removing the src and let alt only, u will see the description -->
+
+
+
+
+
+
+<a href="https://www.freecodecamp.org/news/" target="_blank">Visit freeCodeCamp</a>   <!-- an attributes is element's additional infos and what determine the element's behaviour  -->
+
+<!-- href attribute specify the URL of a LINK, and target attribute specifies where to open the link which in this case _blank is new tab 
+    The a element, also known as the anchor element, is used to create hyperlinks. The text between the opening and closing a tags is the clickable part users select to navigate 
+    href(hypertext reference) is for LINK while src(source) is for IMAGE-->
+
+
+
+
+
+<input type="checkbox" checked />           
+
+<!--input element are used to collect data from user
+    the type attributes set to checkbox is to specifies the type of input
+    
+    The checked attribute is used to specify that the checkbox should be checked by default. 
+    The checked attribute does not require a value. If it is present, the checkbox will be checked by default. 
+    If the attribute is not present, the checkbox will be unchecked
+    this is known as boolean attribute
+
+-->
+
+
+
+<input type="text" disabled>
+
+<!--the type text, u can write in the form input
+    and when disabled, we can't write inside it
+    can try to remove the disabled to test it
+
+-->
+
+
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<!--to use link element to link external resource like stylesheet or css file 
+    rel attribute is used to specify the relationship between the linked resource and the HTML Document
+    in this case we specify it is stylesheet
+    its best to practise separate ur html and css in different files 
+    href attribute to specify the URL of the source
+    "." meaning the current folder
+    link element also need to be place in head element
+-->
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap"
+  rel="stylesheet"
+/>
+
+<!-- example of using external Google Font called Playwrite Cuba
+    the rel attribute is preconnect which means it tells the browser to create an early connection to the value 
+    specified in href  attribute , this is done to sped up loading times for these external resource 
+-->
+
+
+
+<link rel="icon" href="favicon.ico" />
+
+<!-- rel attributes icon is to link icons 
+    href attribute favicon which is aso favourite icon is a small icon displayed in browser tab next to the site title
+    a lot of website use favicon to display their brand icon
+-->
+
+
+
+
+
+

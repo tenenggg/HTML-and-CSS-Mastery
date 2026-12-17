@@ -1,0 +1,187 @@
+<!DOCTYPE html>                                                                         <!-- Tells browser this is HTML5 -->
+<html lang="en">                                                                        <!-- Root of the page -->
+
+
+<head>
+
+  <meta charset="UTF-8">                                                                <!-- Supports all text characters -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">                <!-- Mobile friendly -->
+  <title>NOTES OF HTML</title>                                                          <!-- Browser tab title -->
+  <link rel="stylesheet" href="style.css">                                              <!-- Connect CSS file (external CSS) -->
+
+                                                                                        <!-- or you can use an internal CSS framework by putting <style> here but affecting only this page -->
+                                                                                        <!-- you can also use inline CSS by putting style="" inside any HTML tag but affecting only that tag -->
+                                                                                        <!-- If a CSS is clash, the last one (the latest) overrides the previous ones (the cascading order) -->
+</head>                 
+
+<body>                                                                                  <!-- Everything visible goes inside here -->
+
+  <div class="page">                                                                    <!-- Main wrapper -->
+    <div class="card">                                                                  <!-- Card container -->
+
+      <h1>Welcome</h1>                                                                  <!-- Main heading -->
+
+      <p>
+        This is a simple one-page layout
+        <span class="highlight">using HTML & CSS</span>                                 <!-- Inline text -->
+      </p>
+
+      <form>                                                                            <!-- Form container -->
+        <input type="text" placeholder="Your name">                                     <!-- Text input -->
+        <input type="email" placeholder="Your email">                                   <!-- Email input -->
+        <button type="submit">Submit</button>                                           <!-- Button -->
+      </form>
+
+      <ul>                                                                              <!-- Unordered list -->
+        <li>Item 1</li>                                                                 <!-- List item -->
+        <li>Item 2</li>                                                                 <!-- List item -->
+        <li>Item 3</li>                                                                 <!-- List item -->
+      </ul>
+
+      <a href="https://google.com" target="_blank">
+        Visit Google
+      </a>                                                                              <!-- Link -->
+
+
+
+
+      <table border="1">                                                               <!-- Table with border,if 0 no border -->
+        <thead>                                                                        <!-- Table header(column name) -->
+            <tr>
+            <th>Method</th>
+            <th>Description</th>
+            </tr>
+        </thead>
+
+        <tbody>                                                                      <!-- Table body -->                          
+            <tr>                                                                    
+                <td>document.getElementById(id)</td>
+                <td>Find an element by element id</td>
+            </tr>
+            <tr>
+                <td>document.getElementsByTagName(name)</td>
+                <td>Find elements by tag name</td>
+            </tr>
+            <tr>
+                <td>document.getElementsByClassName(name)</td>
+                <td>Find elements by class name</td>
+            </tr>
+            <tr>
+                <td>document.querySelector(selector)</td>
+                <td>Find the first element that matches a CSS selector</td>
+            </tr>
+            <tr>
+                <td>document.querySelectorAll(selector)</td>
+                <td>Find all elements that match a CSS selector</td>
+            </tr>
+        </tbody>
+
+      </table>                                                                     <!-- End of table -->
+
+
+
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+<!-- 
+
+
+    | Tag     | Use                 |
+    | ------- | ------------------- |
+    | `h1`    | Page title (1 only) |
+    | `h2–h6` | Section titles      |
+    | `p`     | Normal text         |
+    | `span`  | Style part of text  |
+    | `ul`    | Unordered list      |
+    | `li`    | List item           |
+
+
+
+    div → block container (layout)
+
+    span → inline container (text styling)	
+    form → user input section
+    input → text fields/buttons
+    button → clickable button
+    a → hyperlink
+
+
+    | `<div>`          | `<form>`            |
+    | ---------------- | ------------------- |
+    | Just a container | Collects user data  |
+    | No behavior      | Has submit behavior |
+    | Layout & styling | Input & submission  |
+    | No meaning       | Semantic meaning    |
+
+
+    look at form section above, you can see how to create a form in HTML, and below is an example to create a form that actually sends data to a backend server (/submit) using POST method:
+
+    <form action="/submit" method="POST">
+      <input name="name">
+      <input name="email">
+      <button type="submit">Submit</button>
+    </form>
+
+
+    Example of an unordered list:
+
+    <ul>
+      <li>Item 1</li>
+      <li>Item 2</li>
+      <li>Item 3</li>
+    </ul>
+
+
+
+
+
+
+    so you might be wondering what div is really for? YES it is used for grouping, wrapping sections, but what it does?
+    it actually are usefull when u want to style the whole section at once using CSS
+    you dont need to style each element one by one, just wrap them in a div and style the div
+    and better code organization and readability
+    also thats why theres different classes for divs like "page" and "card" above, to style them differently in CSS
+
+    
+
+    
+      
+
+-->
+
+
+<!-- 
+
+      git init
+
+      git status
+      git add .
+      git commit -m "message"
+      git push
+      git pull
+
+
+      | Command  | Meaning          |
+      | -------- | ---------------- |
+      | `status` | What changed     |
+      | `add .`  | Select all files |
+      | `commit` | Save snapshot    |
+      | `push`   | Upload to GitHub |
+      | `pull`   | Download updates |
+
+
+      git remote add origin https://github.com/yourname/repo.git
+      git branch -M main
+      git push -u origin main
+      (only once per repo)
+
+
+
+
+
+-->
