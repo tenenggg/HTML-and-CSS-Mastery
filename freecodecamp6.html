@@ -1,0 +1,66 @@
+
+<!--An HTML entity, or character reference, is a set of characters used to represent a reserved character in HTML.
+-->
+
+
+
+<p>This is an <img /> element</p>
+
+<!--When the HTML parser sees the less-than (<) symbol followed by an HTML tag name, it interprets that as an HTML element. 
+    That is why you are not getting the desired result of This is an <img/> element on the screen.
+    to fix this issue, you can use HTML entities.
+    
+    -->
+    
+
+<p>This is an   &lt;img /&gt;     element</p>
+
+<!--Here is an updated example using the correct HTML entities for the less-than (<) and greater-than (>) symbols
+    Now you should see This is an <img/> element on the screen.
+    These types of character references are known as named character references. 
+    Named references start with an ampersand sign (&) and end with a semicolon (;). 
+    By using a named character reference, the HTML parser will not confuse this with an actual HTML element.
+-->
+
+<p> &#60; </p>
+
+<!--Another type of character reference would be the decimal numeric reference. 
+    This character reference starts with an ampersand sign and hash symbol (#), followed by one or more decimal digits, followed by a semicolon.
+-->
+
+<p> &#x3C; </p>
+
+<!--The last type of character reference would be the hexadecimal numeric reference. 
+    This character reference starts with an ampersand sign, hash symbol, and the letter x. 
+    Then it is followed by one or more ASCII hex digits and ends with a semicolon.
+-->
+
+
+
+
+
+
+
+
+
+
+
+<body>
+  <script>
+    alert("Welcome to freeCodeCamp");
+  </script>
+</body>
+
+<!--The script element is used to embed executable code. Most developers will use this to execute JavaScript code. 
+    JavaScript is used to add interactivity to your web pages. 
+    Common examples of using JavaScript include interactive games, image sliders, and dynamic forms that validate user input in real-time.
+-->
+
+<script src="path-to-javascript-file.js"></script>
+
+<!--While you can technically write all of your JavaScript code inside the script tags, it is considered best practice to link to an external JavaScript file instead
+    The src attribute is used here to specify the location for that external JavaScript file. src stands for "source". 
+    The reason why it is not encouraged to place all of your JavaScript inside the HTML document is because of separation of concerns. 
+    Separation of concerns is a design principle where you separate your programs into distinct sections and have each section address a separate concern. 
+    In this case, we want to separate our JavaScript code from our HTML code.
+-->
